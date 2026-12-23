@@ -2,6 +2,18 @@
 
 A lightweight, read-only dashboard for monitoring Linux services and multiple hosts. Built from the original BotHub monitoring service and its responsive dashboard design, adapted into a portable standalone project.
 
+## Demo preview
+
+Illustrated App-mode views generated from the offline demo's synthetic data (not live screenshots).
+
+![BotHub desktop demo](docs/screenshots/bothub-desktop-demo.svg)
+
+<details><summary>Mobile preview</summary>
+
+![BotHub mobile demo](docs/screenshots/bothub-mobile-demo.svg)
+
+</details>
+
 ## Features
 - Service health from systemd and local HTTP endpoints (status, latency).
 - Host CPU, memory, swap, disk, network and uptime sampled from Linux system interfaces.
