@@ -1,0 +1,6 @@
+{
+  "host": "remote-node",
+  "services": [
+    {"id": "web", "name": "Remote website", "category": "Web", "port": 8181}
+  ]
+}

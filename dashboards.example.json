@@ -1,0 +1,10 @@
+{
+  "host": "local-node",
+  "services": [
+    {"id": "web", "name": "Local website", "category": "Web", "port": 8181, "path": "/"},
+    {"id": "worker", "name": "Example worker", "category": "Workers", "unit": "example-worker.service"}
+  ],
+  "agents": [
+    {"host": "remote-node", "port": 18801}
+  ]
+}
