@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-ui="app">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BotHub · Service overview</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand"><h1>BotHub <span class="tag">Read-only</span></h1><p>One dashboard for your Linux services.</p></div>
+      <div class="header-actions">
+        <button class="btn" id="modeBtn" type="button">Classic view</button>
+        <button class="btn btn-primary" id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </header>
+    <p id="demoNotice" class="notice" hidden>Demo mode · all metrics are synthetic.</p>
+    <p id="error" class="notice" role="status"></p>
+    <p id="statChecked" class="muted"></p>
+    <nav class="nav" aria-label="Dashboard sections">
+      <button class="btn" data-nav="home" aria-current="page">Home</button>
+      <button class="btn" data-nav="bots">Services</button>
+      <button class="btn" data-nav="status">Hosts</button>
+      <button class="btn" data-nav="links">Docs</button>
+      <button class="btn" data-nav="changelog">Changes</button>
+    </nav>
+    <section id="summaryPanel" class="stats" aria-label="Service counts">
+      <div class="stat-card"><div class="stat-label">Total services</div><div class="stat-value" id="statTotal">–</div></div>
+      <div class="stat-card"><div class="stat-label">Online</div><div class="stat-value green" id="statOnline">–</div></div>
+      <div class="stat-card"><div class="stat-label">Offline</div><div class="stat-value red" id="statOffline">–</div></div>
+    </section>
+    <section id="servicePanel">
+      <h2 class="section-title">Services</h2>
+      <div class="filters" id="filterBar"></div>
+      <div class="grid" id="botGrid"></div>
+    </section>
+    <section id="hostPanel"><h2 class="section-title">Host resources</h2><div class="host-grid" id="hostGrid"></div></section>
+    <section id="docsPanel" hidden class="card links">
+      <h2 class="card-title">Documentation & API</h2>
+      <p>Read-only snapshots of service health and Linux resource usage.</p>
+      <a href="/api/status">Service status JSON</a>
+      <a href="/api/system">System metrics JSON</a>
+      <a href="/api/handoff.md">Privacy-minimized handoff</a>
+      <a href="/api/changelog">Release changelog JSON</a>
+    </section>
+    <section id="changelogPanel" hidden class="card"><h2 class="card-title">Changelog</h2><div id="changelogList"></div></section>
+  </div>
+</body>
+</html>
