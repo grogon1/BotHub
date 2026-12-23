@@ -1,5 +1,7 @@
 # BotHub
 
+**[Project website & interactive demo](https://showcase-gallery.replit.app/)** — explore BotHub in your browser with synthetic demo data, and discover the related [BotControl MCP](https://github.com/grogon1/BotControl-MCP) and [Market Scanner & Paper-Trader](https://github.com/grogon1/Market-Scanner-Paper-Trader) projects.
+
 A lightweight, read-only dashboard for monitoring Linux services and multiple hosts. Built from the original BotHub monitoring service and its responsive dashboard design, adapted into a portable standalone project.
 
 ## Demo preview
