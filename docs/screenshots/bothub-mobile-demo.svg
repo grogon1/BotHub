@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1130" viewBox="0 0 390 1130" role="img" aria-label="BotHub App mode demo visual with synthetic data">
+<defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#172139"/><stop offset="1" stop-color="#101825"/></linearGradient></defs>
+<rect x="0" y="0" width="390" height="1130" rx="0" fill="#0b0f17" stroke="none"/>
+<text x="16" y="42" font-family="system-ui,Segoe UI,sans-serif" font-size="27" fill="#f3f4f6" font-weight="750">BotHub</text>
+<rect x="128" y="22" width="90" height="25" rx="10" fill="#1b2944" stroke="none"/>
+<text x="137" y="39" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#93c5fd" font-weight="600">READ-ONLY</text>
+<text x="16" y="66" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#9ca3af" font-weight="400">One dashboard for your Linux services.</text>
+<rect x="16" y="82" width="169" height="25" rx="10" fill="#352a19" stroke="none"/>
+<text x="25" y="99" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#fbbf24" font-weight="600">DEMO · SYNTHETIC DATA</text>
+<rect x="16.0" y="125" width="112.66666666666667" height="79" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="28.0" y="147" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="500">Total services</text>
+<text x="28.0" y="182" font-family="system-ui,Segoe UI,sans-serif" font-size="28" fill="#f3f4f6" font-weight="700">4</text>
+<rect x="138.66666666666669" y="125" width="112.66666666666667" height="79" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="150.66666666666669" y="147" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="500">Online</text>
+<text x="150.66666666666669" y="182" font-family="system-ui,Segoe UI,sans-serif" font-size="28" fill="#10b981" font-weight="700">3</text>
+<rect x="261.33333333333337" y="125" width="112.66666666666667" height="79" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="273.33333333333337" y="147" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="500">Offline</text>
+<text x="273.33333333333337" y="182" font-family="system-ui,Segoe UI,sans-serif" font-size="28" fill="#f87171" font-weight="700">1</text>
+<text x="16" y="238" font-family="system-ui,Segoe UI,sans-serif" font-size="20" fill="#f3f4f6" font-weight="650">Services</text>
+<rect x="16" y="249" width="45" height="25" rx="10" fill="#1e3a65" stroke="none"/>
+<text x="25" y="266" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#bfdbfe" font-weight="600">All</text>
+<rect x="67" y="249" width="71" height="25" rx="10" fill="#111827" stroke="none"/>
+<text x="76" y="266" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Workers</text>
+<rect x="144" y="249" width="49" height="25" rx="10" fill="#111827" stroke="none"/>
+<text x="153" y="266" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Web</text>
+<rect x="199" y="249" width="65" height="25" rx="10" fill="#111827" stroke="none"/>
+<text x="208" y="266" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">node-a</text>
+<rect x="270" y="249" width="65" height="25" rx="10" fill="#111827" stroke="none"/>
+<text x="279" y="266" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">node-b</text>
+<rect x="16.0" y="287" width="358.0" height="100" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="309" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#94a3b8" font-weight="650">WORKERS</text>
+<text x="30.0" y="330" font-family="system-ui,Segoe UI,sans-serif" font-size="17" fill="#f3f4f6" font-weight="680">Event collector</text>
+<circle cx="296.0" cy="311" r="4" fill="#10b981"/>
+<text x="307.0" y="315" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#10b981" font-weight="650">Online</text>
+<text x="30.0" y="349" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">Synthetic ingestion worker</text>
+<rect x="30.0" y="356" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="39.0" y="373" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">node-a</text>
+<rect x="88.0" y="356" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="97.0" y="373" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">active</text>
+<rect x="16.0" y="395" width="358.0" height="100" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="417" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#94a3b8" font-weight="650">WEB</text>
+<text x="30.0" y="438" font-family="system-ui,Segoe UI,sans-serif" font-size="17" fill="#f3f4f6" font-weight="680">Dashboard API</text>
+<circle cx="296.0" cy="419" r="4" fill="#10b981"/>
+<text x="307.0" y="423" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#10b981" font-weight="650">Online</text>
+<text x="30.0" y="457" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">Synthetic HTTP endpoint</text>
+<rect x="30.0" y="464" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="39.0" y="481" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">node-a</text>
+<rect x="88.0" y="464" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="97.0" y="481" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">active</text>
+<rect x="146.0" y="464" width="64" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="155.0" y="481" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">HTTP 200</text>
+<rect x="216.0" y="464" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="225.0" y="481" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">8.4 ms</text>
+<rect x="16.0" y="503" width="358.0" height="100" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="525" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#94a3b8" font-weight="650">WORKERS</text>
+<text x="30.0" y="546" font-family="system-ui,Segoe UI,sans-serif" font-size="17" fill="#f3f4f6" font-weight="680">Queue worker</text>
+<circle cx="296.0" cy="527" r="4" fill="#f87171"/>
+<text x="307.0" y="531" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#f87171" font-weight="650">Offline</text>
+<text x="30.0" y="565" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">Synthetic background job</text>
+<rect x="30.0" y="572" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="39.0" y="589" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">node-b</text>
+<rect x="88.0" y="572" width="64" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="97.0" y="589" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">inactive</text>
+<rect x="16.0" y="611" width="358.0" height="100" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="633" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#94a3b8" font-weight="650">WEB</text>
+<text x="30.0" y="654" font-family="system-ui,Segoe UI,sans-serif" font-size="17" fill="#f3f4f6" font-weight="680">Metrics API</text>
+<circle cx="296.0" cy="635" r="4" fill="#10b981"/>
+<text x="307.0" y="639" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#10b981" font-weight="650">Online</text>
+<text x="30.0" y="673" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">Synthetic health endpoint</text>
+<rect x="30.0" y="680" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="39.0" y="697" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">node-b</text>
+<rect x="88.0" y="680" width="64" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="97.0" y="697" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">HTTP 204</text>
+<rect x="158.0" y="680" width="52" height="25" rx="10" fill="#233048" stroke="none"/>
+<text x="167.0" y="697" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">4.1 ms</text>
+<text x="16" y="736" font-family="system-ui,Segoe UI,sans-serif" font-size="20" fill="#f3f4f6" font-weight="650">Host resources</text>
+<rect x="16.0" y="753" width="358.0" height="152" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="778" font-family="system-ui,Segoe UI,sans-serif" font-size="16" fill="#f3f4f6" font-weight="650">node-a</text>
+<circle cx="354.0" cy="774" r="4" fill="#10b981"/>
+<text x="30.0" y="805" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">CPU</text>
+<rect x="87.0" y="796" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="796" width="38.08" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="805" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">17%</text>
+<text x="30.0" y="829" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">RAM</text>
+<rect x="87.0" y="820" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="820" width="91.84" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="829" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">41%</text>
+<text x="30.0" y="853" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">DISK</text>
+<rect x="87.0" y="844" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="844" width="51.52" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="853" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">23%</text>
+<text x="30.0" y="890" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="400">Uptime 8d 4h · ↓ 11 KB/s · ↑ 5 KB/s</text>
+<rect x="16.0" y="917" width="358.0" height="152" rx="14" fill="url(#card)" stroke="#263249"/>
+<text x="30.0" y="942" font-family="system-ui,Segoe UI,sans-serif" font-size="16" fill="#f3f4f6" font-weight="650">node-b</text>
+<circle cx="354.0" cy="938" r="4" fill="#10b981"/>
+<text x="30.0" y="969" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">CPU</text>
+<rect x="87.0" y="960" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="960" width="62.72" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="969" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">28%</text>
+<text x="30.0" y="993" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">RAM</text>
+<rect x="87.0" y="984" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="984" width="109.76" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="993" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">49%</text>
+<text x="30.0" y="1017" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#9ca3af" font-weight="400">DISK</text>
+<rect x="87.0" y="1008" width="224.0" height="7" rx="4" fill="#29344a" stroke="none"/>
+<rect x="87.0" y="1008" width="71.68" height="7" rx="4" fill="#60a5fa" stroke="none"/>
+<text x="321.0" y="1017" font-family="system-ui,Segoe UI,sans-serif" font-size="12" fill="#f3f4f6" font-weight="600">32%</text>
+<text x="30.0" y="1054" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="400">Uptime 9d 4h · ↓ 12 KB/s · ↑ 6 KB/s</text>
+<rect x="0" y="1081" width="390" height="49" rx="0" fill="#131d30" stroke="none"/>
+<text x="13" y="1111" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#93c5fd" font-weight="600">Home</text>
+<text x="88" y="1111" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Services</text>
+<text x="163" y="1111" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Hosts</text>
+<text x="238" y="1111" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Docs</text>
+<text x="313" y="1111" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#9ca3af" font-weight="600">Changes</text>
+</svg>
